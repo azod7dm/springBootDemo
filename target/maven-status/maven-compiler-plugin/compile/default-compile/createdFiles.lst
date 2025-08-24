@@ -1,0 +1,6 @@
+ru\netology\springBootDemo\config\AppConfig.class
+ru\netology\springBootDemo\controller\ProfileController.class
+ru\netology\springBootDemo\profile\SystemProfile.class
+ru\netology\springBootDemo\profile\DevProfile.class
+ru\netology\springBootDemo\profile\ProductionProfile.class
+ru\netology\springBootDemo\SpringBootDemoApplication.class
